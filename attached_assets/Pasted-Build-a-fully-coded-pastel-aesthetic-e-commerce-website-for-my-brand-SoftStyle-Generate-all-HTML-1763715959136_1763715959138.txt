@@ -1,0 +1,240 @@
+Build a fully coded, pastel-aesthetic e-commerce website for my brand “SoftStyle.”
+Generate all HTML, CSS, and JavaScript code in clean folders (index.html, styles.css, script.js, assets folder).
+The website must be beautiful, responsive, and ready for GitHub Pages.
+
+🎀 🎨 DESIGN STYLE & BRANDING
+
+Create the site with a soft, pastel, aesthetic, minimal and premium design.
+
+Color palette (use softly):
+
+#F8DDE8 (light pink)
+
+#FCEEE9 (peach-cream)
+
+#FFF7FC (soft white)
+
+#F4C9D8 (rose)
+
+#E3E3E3 (light grey)
+
+Brand Name: SoftStyle
+Tagline: Affordable Aesthetic Trends
+Brand Mood: Cute + Minimal + Premium + Pastel
+
+Use:
+
+Rounded corners
+
+Soft drop shadows
+
+Smooth fade animations
+
+Elegant pastel gradients
+
+A clean and aesthetic typographic hierarchy
+
+🏠 PAGE 1 — HOME PAGE
+
+Generate a full homepage containing:
+
+Hero Section
+
+Large SoftStyle logo
+
+Tagline: “Affordable Aesthetic Trends for Everyone”
+
+Buttons: Shop Now, New Arrivals
+
+Pastel gradient background
+
+Aesthetic fashion photo placeholders
+
+New Arrivals Section
+
+Display a grid with product cards:
+
+Image
+
+Product name
+
+Price
+
+Small pastel badge: “COD Available”
+
+Add to Cart button
+
+Why Shop With Us Section
+
+Four soft pastel cards:
+
+COD Available
+
+Fast Delivery
+
+Affordable Pricing
+
+Trusted Quality
+
+Customer Reviews Carousel
+
+Cute minimal pastel review bubbles.
+
+Instagram Feed Preview
+
+Mockup “@softstyle.in”
+
+🛍️ PAGE 2 — SHOP PAGE
+
+Create a shop page with category filter tabs:
+
+Categories:
+
+Clothes
+
+Bags
+
+Accessories
+
+Beauty
+
+Product Card Layout:
+
+Each card contains:
+
+Image
+
+Product title
+
+Price
+
+Short 1-line description
+
+“Add to Cart” button
+
+SoftStyle branding on hover
+
+Use a 3-column layout on desktop, 2-column on tablet, 1-column on mobile.
+
+🌸 PAGE 3 — ABOUT US PAGE
+
+Add this exact text:
+
+About SoftStyle
+
+SoftStyle is a small Indian fashion brand created to bring beautiful, aesthetic, trendy products at affordable prices.
+We focus on soft pastels, minimal designs, and cute essentials that make everyday style effortless and joyful.
+
+Our Mission
+
+To make aesthetic fashion accessible, trustworthy, and budget-friendly for everyone.
+
+What We Believe
+
+✨ Good quality should be affordable
+✨ Style should be soft, simple and aesthetic
+✨ Customers deserve honesty and fast support
+
+Why Choose SoftStyle?
+
+Curated with love
+
+New drops every week
+
+Student-friendly prices
+
+COD available India-wide
+
+💬 PAGE 4 — CONTACT PAGE
+
+Include:
+
+WhatsApp “Order Now” button
+
+Instagram link
+
+Contact form
+
+Email field
+
+Soft pastel icons
+
+COD notice
+
+🛠️ TECHNICAL REQUIREMENTS
+
+The AI must generate:
+
+Files:
+
+index.html
+
+shop.html
+
+about.html
+
+contact.html
+
+styles.css
+
+script.js
+
+/assets folder (images placeholders)
+
+Functional Requirements
+
+Fully responsive (mobile, tablet, desktop)
+
+Smooth animations
+
+Sticky navbar
+
+Toggle menu on mobile
+
+Soft hover effects
+
+Organized CSS classes
+
+Clean, readable code
+
+Cart Behaviour (simple JS):
+
+Add to cart
+
+Cart count in navbar
+
+LocalStorage support
+
+📦 PRODUCT TEMPLATE (Use for sample items)
+Clothes
+
+Oversized Tee — ₹350
+
+Ribbed Top — ₹299
+
+Cotton Kurti — ₹399
+
+Bags
+
+Korean Mini Sling — ₹499
+
+Pastel Tote Bag — ₹250
+
+Accessories
+
+Layered Necklace — ₹149
+
+Jhumka Set — ₹89
+
+Beauty
+
+Lip Gloss — ₹120
+
+Body Mist — ₹199
+
+📢 FINISHING INSTRUCTIONS
+
+Generate the entire website code in clean structure.
+Do NOT skip any page or section.
+Make sure design is pastel, cute, minimal and premium.
+All code must be fully functional and ready for GitHub Pages.
